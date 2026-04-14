@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pep-001",
+    "name": "BPC-157",
+    "category": "healing",
+    "typical_dose_mcg": 250,
+    "half_life_hours": 4,
+    "storage_notes": "Store reconstituted vial in refrigerator. Stable for 2-3 weeks.",
+    "description": "Body Protection Compound. A synthetic peptide derived from gastric juice proteins. Researched for tissue repair, gut healing, and recovery support.",
+    "icon_name": "healing"
+  },
+  {
+    "id": "pep-002",
+    "name": "TB-500",
+    "category": "healing",
+    "typical_dose_mcg": 2500,
+    "half_life_hours": 72,
+    "storage_notes": "Refrigerate after reconstitution. Use within 20 days.",
+    "description": "Thymosin Beta-4. A naturally occurring peptide researched for wound healing, flexibility, and tissue repair.",
+    "icon_name": "healing"
+  },
+  {
+    "id": "pep-003",
+    "name": "Semaglutide",
+    "category": "weight_loss",
+    "typical_dose_mcg": 250,
+    "half_life_hours": 168,
+    "storage_notes": "Refrigerate. Stable for 4-6 weeks after reconstitution.",
+    "description": "GLP-1 receptor agonist. Researched for appetite regulation and metabolic support. Weekly dosing protocol.",
+    "icon_name": "weight_loss"
+  },
+  {
+    "id": "pep-004",
+    "name": "Tirzepatide",
+    "category": "weight_loss",
+    "typical_dose_mcg": 2500,
+    "half_life_hours": 120,
+    "storage_notes": "Refrigerate. Use within 4 weeks of reconstitution.",
+    "description": "Dual GIP/GLP-1 receptor agonist. Researched for metabolic support and appetite regulation. Weekly dosing.",
+    "icon_name": "weight_loss"
+  },
+  {
+    "id": "pep-005",
+    "name": "CJC-1295",
+    "category": "growth",
+    "typical_dose_mcg": 100,
+    "half_life_hours": 168,
+    "storage_notes": "Refrigerate after reconstitution. Use within 3 weeks.",
+    "description": "Growth hormone releasing hormone analog. Researched for sustained GH elevation. Often combined with Ipamorelin.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-006",
+    "name": "Ipamorelin",
+    "category": "growth",
+    "typical_dose_mcg": 200,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Stable for 2-3 weeks after reconstitution.",
+    "description": "Selective growth hormone secretagogue. Researched for GH release without appetite stimulation. Often paired with CJC-1295.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-007",
+    "name": "Retatrutide",
+    "category": "weight_loss",
+    "typical_dose_mcg": 1000,
+    "half_life_hours": 168,
+    "storage_notes": "Refrigerate. Use within 4 weeks.",
+    "description": "Triple agonist (GIP/GLP-1/Glucagon). Researched for metabolic support. Weekly dosing protocol.",
+    "icon_name": "weight_loss"
+  },
+  {
+    "id": "pep-008",
+    "name": "GHRP-6",
+    "category": "growth",
+    "typical_dose_mcg": 100,
+    "half_life_hours": 0.5,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Growth hormone releasing peptide. Researched for GH release and appetite stimulation.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-009",
+    "name": "GHRP-2",
+    "category": "growth",
+    "typical_dose_mcg": 100,
+    "half_life_hours": 0.5,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Growth hormone releasing peptide. Similar to GHRP-6 but with less appetite stimulation.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-010",
+    "name": "PT-141",
+    "category": "immune",
+    "typical_dose_mcg": 1750,
+    "half_life_hours": 4,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Bremelanotide. A melanocortin receptor agonist researched for various physiological functions.",
+    "icon_name": "immune"
+  },
+  {
+    "id": "pep-011",
+    "name": "Melanotan II",
+    "category": "tanning",
+    "typical_dose_mcg": 250,
+    "half_life_hours": 1,
+    "storage_notes": "Refrigerate. Use within 4 weeks. Protect from light.",
+    "description": "Melanocortin receptor agonist. Researched for melanogenesis stimulation.",
+    "icon_name": "tanning"
+  },
+  {
+    "id": "pep-012",
+    "name": "AOD-9604",
+    "category": "weight_loss",
+    "typical_dose_mcg": 300,
+    "half_life_hours": 1,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Fragment of human growth hormone. Researched for fat metabolism without GH side effects.",
+    "icon_name": "weight_loss"
+  },
+  {
+    "id": "pep-013",
+    "name": "Sermorelin",
+    "category": "growth",
+    "typical_dose_mcg": 200,
+    "half_life_hours": 0.2,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "GHRH analog. Researched for natural GH release stimulation. Often dosed before bed.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-014",
+    "name": "Tesamorelin",
+    "category": "growth",
+    "typical_dose_mcg": 2000,
+    "half_life_hours": 0.5,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "GHRH analog. FDA-approved for lipodystrophy. Researched for GH release and body composition.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-015",
+    "name": "Epithalon",
+    "category": "anti_aging",
+    "typical_dose_mcg": 5000,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Tetrapeptide researched for telomerase activation and cellular longevity.",
+    "icon_name": "anti_aging"
+  },
+  {
+    "id": "pep-016",
+    "name": "GHK-Cu",
+    "category": "anti_aging",
+    "typical_dose_mcg": 200,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Copper peptide. Researched for skin rejuvenation, wound healing, and collagen synthesis.",
+    "icon_name": "anti_aging"
+  },
+  {
+    "id": "pep-017",
+    "name": "Selank",
+    "category": "cognitive",
+    "typical_dose_mcg": 250,
+    "half_life_hours": 0.5,
+    "storage_notes": "Refrigerate. Use within 2 weeks. Often used intranasally.",
+    "description": "Synthetic analog of tuftsin. Researched for anxiolytic and nootropic properties.",
+    "icon_name": "cognitive"
+  },
+  {
+    "id": "pep-018",
+    "name": "Semax",
+    "category": "cognitive",
+    "typical_dose_mcg": 600,
+    "half_life_hours": 0.5,
+    "storage_notes": "Refrigerate. Use within 2 weeks. Often used intranasally.",
+    "description": "Synthetic ACTH analog. Researched for cognitive enhancement and neuroprotection.",
+    "icon_name": "cognitive"
+  },
+  {
+    "id": "pep-019",
+    "name": "KPV",
+    "category": "immune",
+    "typical_dose_mcg": 500,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Tripeptide derived from alpha-MSH. Researched for anti-inflammatory and antimicrobial properties.",
+    "icon_name": "immune"
+  },
+  {
+    "id": "pep-020",
+    "name": "LL-37",
+    "category": "immune",
+    "typical_dose_mcg": 100,
+    "half_life_hours": 4,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Human cathelicidin antimicrobial peptide. Researched for immune modulation and antimicrobial activity.",
+    "icon_name": "immune"
+  },
+  {
+    "id": "pep-021",
+    "name": "MOTS-c",
+    "category": "anti_aging",
+    "typical_dose_mcg": 5000,
+    "half_life_hours": 24,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Mitochondrial-derived peptide. Researched for metabolic regulation, exercise mimetic effects, and longevity.",
+    "icon_name": "anti_aging"
+  },
+  {
+    "id": "pep-022",
+    "name": "SS-31",
+    "category": "anti_aging",
+    "typical_dose_mcg": 500,
+    "half_life_hours": 4,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Elamipretide. Mitochondria-targeted peptide. Researched for mitochondrial function and cellular energy.",
+    "icon_name": "anti_aging"
+  },
+  {
+    "id": "pep-023",
+    "name": "Dihexa",
+    "category": "cognitive",
+    "typical_dose_mcg": 10,
+    "half_life_hours": 12,
+    "storage_notes": "Refrigerate. Very potent - accurate dosing critical. Use within 2 weeks.",
+    "description": "Angiotensin IV analog. Researched for cognitive enhancement and neuroplasticity at very low doses.",
+    "icon_name": "cognitive"
+  },
+  {
+    "id": "pep-024",
+    "name": "Thymosin Alpha-1",
+    "category": "immune",
+    "typical_dose_mcg": 1600,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Immune-modulating peptide. Researched for immune system support and T-cell maturation.",
+    "icon_name": "immune"
+  },
+  {
+    "id": "pep-025",
+    "name": "NAD+",
+    "category": "anti_aging",
+    "typical_dose_mcg": 100000,
+    "half_life_hours": 1,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Nicotinamide adenine dinucleotide. Coenzyme researched for cellular energy, DNA repair, and longevity.",
+    "icon_name": "anti_aging"
+  },
+  {
+    "id": "pep-026",
+    "name": "Hexarelin",
+    "category": "growth",
+    "typical_dose_mcg": 100,
+    "half_life_hours": 1,
+    "storage_notes": "Refrigerate. Use within 3 weeks.",
+    "description": "Growth hormone secretagogue. Researched for potent GH release. May cause desensitization with prolonged use.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-027",
+    "name": "MK-677",
+    "category": "growth",
+    "typical_dose_mcg": 25000,
+    "half_life_hours": 24,
+    "storage_notes": "Oral administration. Store in cool, dry place.",
+    "description": "Ibutamoren. Non-peptide GH secretagogue. Oral dosing. Researched for sustained GH and IGF-1 elevation.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-028",
+    "name": "BPC-157 + TB-500",
+    "category": "healing",
+    "typical_dose_mcg": 500,
+    "half_life_hours": 4,
+    "storage_notes": "Refrigerate. Pre-mixed blend. Use within 2 weeks.",
+    "description": "Popular healing stack combining BPC-157 and TB-500. Researched for synergistic tissue repair.",
+    "icon_name": "healing"
+  },
+  {
+    "id": "pep-029",
+    "name": "CJC-1295 + Ipamorelin",
+    "category": "growth",
+    "typical_dose_mcg": 300,
+    "half_life_hours": 2,
+    "storage_notes": "Refrigerate. Pre-mixed blend. Use within 2-3 weeks.",
+    "description": "Popular GH stack combining CJC-1295 and Ipamorelin. Researched for synergistic GH release.",
+    "icon_name": "growth"
+  },
+  {
+    "id": "pep-030",
+    "name": "PE-22-28",
+    "category": "cognitive",
+    "typical_dose_mcg": 200,
+    "half_life_hours": 6,
+    "storage_notes": "Refrigerate. Use within 2 weeks.",
+    "description": "Spadin analog. Researched for antidepressant-like effects and neuroplasticity via TREK-1 channel modulation.",
+    "icon_name": "cognitive"
+  }
+]

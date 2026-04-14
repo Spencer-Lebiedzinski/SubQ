@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ach-001",
+    "slug": "first_pin",
+    "name": "First Pin",
+    "description": "Log your first injection",
+    "icon_name": "syringe",
+    "xp_reward": 50,
+    "condition_type": "first_log",
+    "condition_value": 1
+  },
+  {
+    "id": "ach-002",
+    "slug": "scanner_pro",
+    "name": "Scanner Pro",
+    "description": "Use VialVision for the first time",
+    "icon_name": "camera",
+    "xp_reward": 50,
+    "condition_type": "first_scan",
+    "condition_value": 1
+  },
+  {
+    "id": "ach-003",
+    "slug": "three_day_streak",
+    "name": "Getting Started",
+    "description": "Maintain a 3-day streak",
+    "icon_name": "flame",
+    "xp_reward": 75,
+    "condition_type": "streak",
+    "condition_value": 3
+  },
+  {
+    "id": "ach-004",
+    "slug": "week_warrior",
+    "name": "Week Warrior",
+    "description": "Maintain a 7-day streak",
+    "icon_name": "flame",
+    "xp_reward": 150,
+    "condition_type": "streak",
+    "condition_value": 7
+  },
+  {
+    "id": "ach-005",
+    "slug": "two_week_titan",
+    "name": "Two Week Titan",
+    "description": "Maintain a 14-day streak",
+    "icon_name": "flame",
+    "xp_reward": 300,
+    "condition_type": "streak",
+    "condition_value": 14
+  },
+  {
+    "id": "ach-006",
+    "slug": "monthly_master",
+    "name": "Monthly Master",
+    "description": "Maintain a 30-day streak",
+    "icon_name": "crown",
+    "xp_reward": 500,
+    "condition_type": "streak",
+    "condition_value": 30
+  },
+  {
+    "id": "ach-007",
+    "slug": "sixty_day_legend",
+    "name": "60-Day Legend",
+    "description": "Maintain a 60-day streak",
+    "icon_name": "crown",
+    "xp_reward": 1000,
+    "condition_type": "streak",
+    "condition_value": 60
+  },
+  {
+    "id": "ach-008",
+    "slug": "ninety_day_king",
+    "name": "Quarter King",
+    "description": "Maintain a 90-day streak",
+    "icon_name": "crown",
+    "xp_reward": 2000,
+    "condition_type": "streak",
+    "condition_value": 90
+  },
+  {
+    "id": "ach-009",
+    "slug": "ten_doses",
+    "name": "Double Digits",
+    "description": "Log 10 total doses",
+    "icon_name": "chart",
+    "xp_reward": 100,
+    "condition_type": "total_logs",
+    "condition_value": 10
+  },
+  {
+    "id": "ach-010",
+    "slug": "fifty_doses",
+    "name": "Half Century",
+    "description": "Log 50 total doses",
+    "icon_name": "chart",
+    "xp_reward": 250,
+    "condition_type": "total_logs",
+    "condition_value": 50
+  },
+  {
+    "id": "ach-011",
+    "slug": "century_club",
+    "name": "Century Club",
+    "description": "Log 100 total doses",
+    "icon_name": "trophy",
+    "xp_reward": 500,
+    "condition_type": "total_logs",
+    "condition_value": 100
+  },
+  {
+    "id": "ach-012",
+    "slug": "multi_stacker",
+    "name": "Multi-Stacker",
+    "description": "Run 3+ active protocols simultaneously",
+    "icon_name": "layers",
+    "xp_reward": 200,
+    "condition_type": "protocols_active",
+    "condition_value": 3
+  },
+  {
+    "id": "ach-013",
+    "slug": "rotation_station",
+    "name": "Rotation Station",
+    "description": "Use 4+ different injection sites",
+    "icon_name": "rotate",
+    "xp_reward": 150,
+    "condition_type": "sites_used",
+    "condition_value": 4
+  },
+  {
+    "id": "ach-014",
+    "slug": "calculator_whiz",
+    "name": "Calculator Whiz",
+    "description": "Save 10 reconstitution calculations",
+    "icon_name": "calculator",
+    "xp_reward": 100,
+    "condition_type": "calculations_saved",
+    "condition_value": 10
+  },
+  {
+    "id": "ach-015",
+    "slug": "leveled_up",
+    "name": "Leveled Up",
+    "description": "Reach Level 5",
+    "icon_name": "star",
+    "xp_reward": 200,
+    "condition_type": "level_reached",
+    "condition_value": 5
+  },
+  {
+    "id": "ach-016",
+    "slug": "elite_status",
+    "name": "Elite Status",
+    "description": "Reach Level 10",
+    "icon_name": "star",
+    "xp_reward": 500,
+    "condition_type": "level_reached",
+    "condition_value": 10
+  },
+  {
+    "id": "ach-017",
+    "slug": "full_rotation",
+    "name": "Full Rotation",
+    "description": "Use all 8 injection sites",
+    "icon_name": "rotate",
+    "xp_reward": 300,
+    "condition_type": "sites_used",
+    "condition_value": 8
+  },
+  {
+    "id": "ach-018",
+    "slug": "five_hundred_doses",
+    "name": "Veteran",
+    "description": "Log 500 total doses",
+    "icon_name": "medal",
+    "xp_reward": 1000,
+    "condition_type": "total_logs",
+    "condition_value": 500
+  },
+  {
+    "id": "ach-019",
+    "slug": "half_year_streak",
+    "name": "Half Year Hero",
+    "description": "Maintain a 180-day streak",
+    "icon_name": "crown",
+    "xp_reward": 5000,
+    "condition_type": "streak",
+    "condition_value": 180
+  },
+  {
+    "id": "ach-020",
+    "slug": "year_streak",
+    "name": "365 Legend",
+    "description": "Maintain a full year streak",
+    "icon_name": "crown",
+    "xp_reward": 10000,
+    "condition_type": "streak",
+    "condition_value": 365
+  }
+]
